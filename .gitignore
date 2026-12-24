@@ -1,0 +1,12 @@
+# This repository is the public download only. Never commit loader source,
+# backend code, build outputs, or runtime config.
+*.exe
+*.dll
+*.pdb
+*.lib
+*.obj
+BaimTheoryLoader.json
+*.btvault
+.env
+build/
+dist/
