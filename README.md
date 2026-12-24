@@ -10,6 +10,18 @@ Sign in to any Steam account instantly — no password typing, no Steam Guard co
 
 Grab `BaimTheoryLoader.exe` from the **Assets** list. Free. No install.
 
+<br>
+
+[![Latest release](https://img.shields.io/github/v/release/koryboyd/BaimTheory-Loader?label=version&color=e09e54)](https://github.com/koryboyd/BaimTheory-Loader/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/koryboyd/BaimTheory-Loader/total?label=downloads&color=2fae69)](https://github.com/koryboyd/BaimTheory-Loader/releases)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0a84ff?logo=windows&logoColor=white)
+![Price](https://img.shields.io/badge/loader-free-2fae69)
+[![Discord](https://img.shields.io/badge/Discord-join%20%26%20buy-5865F2?logo=discord&logoColor=white)](https://discord.gg/YOUR-INVITE)
+
+🔒 Only distributed here — **verify every build** on [VirusTotal](https://www.virustotal.com/gui/home/search). Your logins stay **encrypted on your own PC**.
+
+💬 **[Join the Discord](https://discord.gg/YOUR-INVITE)** for live stock, buying help and support.
+
 </div>
 
 ---
@@ -89,6 +101,8 @@ If you want a ready-to-play account instead of setting one up yourself:
 - **Warranty:** every purchase includes a **6-hour** warranty (**12 hours** if you add it at checkout) with up to **3 replacements**. Account **bans are not covered**.
 - **Extras:** store credit, gifting, pre-orders and back-in-stock alerts.
 
+> ✅ **Buying takes ~2 minutes and is covered.** Pick an account → scan the QR with your wallet → it lands in your vault automatically. Every order has a warranty with up to 3 replacements. Prices start from a few dollars.
+
 ---
 
 ## Getting started
@@ -139,9 +153,17 @@ The loader updates itself. Every update is verified against our signing keys and
 
 ---
 
-## "Windows protected your PC"
+## Is it safe? Verify every download
 
-The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first time you run it. Click **More info → Run anyway**. For peace of mind, check that the file's **SHA-256 matches the hash in the release notes** before running it.
+BaimTheory Loader is distributed **only** from this GitHub page and its [Releases](https://github.com/koryboyd/BaimTheory-Loader/releases). Don't trust copies from anywhere else.
+
+- **Scan it yourself.** Every release lists the file's **SHA-256**. Paste that hash into [VirusTotal](https://www.virustotal.com/gui/home/search), or upload the `.exe` directly, to see the scan.
+- **Check the hash matches.** In PowerShell: `Get-FileHash .\BaimTheoryLoader.exe` — it must match the value in the release notes.
+- **Verified updates.** The loader only installs updates that match our signing keys and an exact file hash, so you always run a genuine build.
+
+### "Windows protected your PC"
+
+The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first time you run it. Click **More info → Run anyway** — after you've confirmed the SHA-256 above.
 
 ---
 
@@ -163,6 +185,10 @@ The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first
 
 ## Support
 
-Use **Help & support** inside the loader, or open an [issue](https://github.com/koryboyd/BaimTheory-Loader/issues).
+- 💬 **[Discord](https://discord.gg/YOUR-INVITE)** — fastest help, live stock and buying support.
+- 🐛 **[Open an issue](https://github.com/koryboyd/BaimTheory-Loader/issues)** for bugs and feature requests.
+- Or use **Help & support** inside the loader.
+
+See what buyers say in **[VOUCHES.md](VOUCHES.md)**.
 
 *This repository hosts the official BaimTheory Loader download and release notes.*
