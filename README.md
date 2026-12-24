@@ -189,6 +189,4 @@ The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first
 - 🐛 **[Open an issue](https://github.com/koryboyd/BaimTheory-Loader/issues)** for bugs and feature requests.
 - Or use **Help & support** inside the loader.
 
-See what buyers say in **[VOUCHES.md](VOUCHES.md)**.
-
 *This repository hosts the official BaimTheory Loader download and release notes.*
