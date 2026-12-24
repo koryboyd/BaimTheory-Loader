@@ -28,5 +28,5 @@ _No vouches added yet._
 ---
 
 ### Want to add yours?
-Post in the **#vouches** channel on our [Discord](https://discord.gg/YOUR-INVITE)
+Post in the **#vouches** channel on our [Discord](https://discord.gg/7F2vyGDcy4)
 and we'll feature it here.

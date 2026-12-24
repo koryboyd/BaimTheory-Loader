@@ -16,11 +16,11 @@ Grab `BaimTheoryLoader.exe` from the **Assets** list. Free. No install.
 [![Downloads](https://img.shields.io/github/downloads/koryboyd/BaimTheory-Loader/total?label=downloads&color=2fae69)](https://github.com/koryboyd/BaimTheory-Loader/releases)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0a84ff?logo=windows&logoColor=white)
 ![Price](https://img.shields.io/badge/loader-free-2fae69)
-[![Discord](https://img.shields.io/badge/Discord-join%20%26%20buy-5865F2?logo=discord&logoColor=white)](https://discord.gg/YOUR-INVITE)
+[![Discord](https://img.shields.io/badge/Discord-join%20%26%20buy-5865F2?logo=discord&logoColor=white)](https://discord.gg/7F2vyGDcy4)
 
 🔒 Only distributed here — **verify every build** on [VirusTotal](https://www.virustotal.com/gui/home/search). Your logins stay **encrypted on your own PC**.
 
-💬 **[Join the Discord](https://discord.gg/YOUR-INVITE)** for live stock, buying help and support.
+💬 **[Join the Discord](https://discord.gg/7F2vyGDcy4)** for live stock, buying help and support.
 
 </div>
 
@@ -185,7 +185,7 @@ The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first
 
 ## Support
 
-- 💬 **[Discord](https://discord.gg/YOUR-INVITE)** — fastest help, live stock and buying support.
+- 💬 **[Discord](https://discord.gg/7F2vyGDcy4)** — fastest help, live stock and buying support.
 - 🐛 **[Open an issue](https://github.com/koryboyd/BaimTheory-Loader/issues)** for bugs and feature requests.
 - Or use **Help & support** inside the loader.
 
