@@ -2,252 +2,198 @@
 
 # BaimTheory Loader
 
-**One-click Steam account loader and manager for Windows.**
+**Launch any of your Steam accounts in one click. Free, for Windows.**
 
-Sign in to any Steam account instantly — no password typing, no Steam Guard codes. Keep as many accounts as you like in an encrypted vault and switch between them in a click. Optionally buy ready-to-play accounts right inside the app.
+Keep every account in one encrypted vault and switch without retyping passwords or Steam Guard codes. Need another account? There's an optional store built in.
 
 ### ➡️ [Download the latest version](https://github.com/koryboyd/BaimTheory-Loader/releases/latest)
 
-Grab `BaimTheoryLoader.exe` from the **Assets** list. Free. No install.
-
-<br>
+Get the `.exe` from the **Assets** list. Windows 10 or 11 (64-bit), with Steam installed.
 
 [![Latest release](https://img.shields.io/github/v/release/koryboyd/BaimTheory-Loader?label=version&color=e09e54)](https://github.com/koryboyd/BaimTheory-Loader/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/koryboyd/BaimTheory-Loader/total?label=downloads&color=2fae69)](https://github.com/koryboyd/BaimTheory-Loader/releases)
-![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0a84ff?logo=windows&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0a84ff)
 ![Price](https://img.shields.io/badge/loader-free-2fae69)
-[![Discord](https://img.shields.io/badge/Discord-join%20%26%20buy-5865F2?logo=discord&logoColor=white)](https://discord.gg/7F2vyGDcy4)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/7F2vyGDcy4)
 
-🔒 Only distributed here — **verify every build** on [VirusTotal](https://www.virustotal.com/gui/home/search). Your logins stay **encrypted on your own PC**.
-
-💬 **[Join the Discord](https://discord.gg/7F2vyGDcy4)** for live stock, buying help and support.
+[Get started](#get-started) · [Store](#the-store-optional) · [Features](#features) · [Security](#security-and-privacy) · [FAQ](#faq) · [Discord](https://discord.gg/7F2vyGDcy4)
 
 </div>
 
 ---
 
-## What is it?
+## Why use it
 
-BaimTheory Loader does two things:
-
-1. **A multi-account loader.** Store all your Steam accounts — your own, your alts, your bought ones — in one encrypted vault. Press **Launch** and it signs Steam in to that account for you. Switching account is one click instead of signing out, typing a password and waiting for a Steam Guard code.
-
-2. **A store (optional).** Browse and buy ready-to-play Steam accounts for popular games, pay with crypto, and the account drops straight into your vault. You never have to use the store — the loader is fully useful with accounts you already own.
-
-> You keep control of your accounts. Logins are stored **encrypted on your own PC**, never on a server.
-
----
-
-## Why people use it
-
-- **Instant sign-in.** Launch any account without typing a password or waiting for a 2FA code.
-- **Unlimited accounts, one window.** Mains, smurfs, bought accounts — all in one place, searchable and grouped.
-- **Bring your own accounts.** Add accounts you already own by password or token. The store is optional.
-- **Encrypted vault.** Your logins are protected on your PC and locked behind a master password or Windows Hello.
-- **Never lose an account.** Automatic encrypted backups, plus cloud recovery, so you can move to a new PC or recover after reinstalling Windows.
-- **Built-in Steam tools.** Steam Guard codes, trade confirmations, ban/hours checks, card idling and more — without juggling the mobile app.
+- **One-click switching.** Press **Launch** and Steam reopens signed in to that account.
+- **All your accounts in one place.** Groups, tags, notes, favourites and fast search.
+- **Know before you launch.** See bans, CS2 cooldowns, hours, Steam level and token expiry.
+- **Encrypted on your PC.** Add a master password or Windows Hello if you want one.
+- **Steam tools built in.** Steam Guard codes, trades, market, idling and card farming.
+- **More than Steam.** Switch sign-ins for 22 other apps too.
 
 ---
 
-## The multi-account loader
+## Get started
 
-This is the heart of the app, and it works with any Steam account you own.
+1. Download the `.exe` from the [latest release](https://github.com/koryboyd/BaimTheory-Loader/releases/latest) and open it.
+2. Choose **Install** (no administrator rights needed) or **Just run it**.
+3. Add an account you own, or buy one in the store.
 
-### Your vault
-- Add accounts by **Steam password** or by **login token**, or import a `.maFile` for Steam Guard.
-- **Groups and tags** (`main`, `smurf`, `rust`…), favourites, custom display names, and private notes stored only in your encrypted vault.
-- **Powerful search.** Type in the search box or press **Ctrl+K** anywhere to jump to an account. The box understands filters like `is:ready`, `is:rejected`, `is:expiring`, `game:rust` and `tag:main`, and you can **save searches** you use often.
-- **Dashboard** tiles summarise your vault at a glance — ready to launch, tokens expiring, rejected — and click a tile to open those accounts.
-- **Health at a glance:** VAC/game bans, CS2 cooldowns, hours, Steam level and token expiry show on every account before you launch, kept fresh by a background check.
+**Add your own account:** open **My accounts → Add accounts**. Sign in with its Steam password, or paste a `login----token` line. You can then attach a Steam Guard `.maFile` to it.
 
-### Launching
-- **One click to play.** The loader closes Steam if it's open and reopens it already signed in to the chosen account. Your other accounts stay saved — no password, no Steam Guard code.
-- **Start a game straight away** — pick a game to auto-launch after sign-in, with per-account launch options.
-- **Sign in Invisible or Online**, or start Steam in **offline mode** (after one online sign-in on that PC).
-- **Auto-start accounts** — mark accounts to sign in automatically when the loader opens.
-- **Rest / rotate accounts** — "rest" an account to skip it in *Launch next*, handy for rotating smurfs or cooling down after a match.
-- Create a **desktop shortcut** to launch a specific account directly.
+**Then play:** select the account and press **Launch**.
 
-### Per-game extras
-- **CS2:** copy configs and weapon loadouts between accounts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, view stats on Leetify / csstats.gg.
-- **Rust:** save and apply per-account Rust configs and launch options.
-- **Any game:** back up and restore a game's settings (Steam userdata), or copy one account's settings to another.
-
----
-
-## Steam tools
-
-A built-in toolbox so you rarely need Steam's mobile app or extra sites:
-
-- **Mobile authenticator** — turn an account's Steam Guard mobile authenticator on, show **live 2FA codes**, export authenticator files, and import existing `.maFile`s.
-- **Sign-in approvals** — approve or deny Steam sign-in requests right from the loader, like the phone app's green tick.
-- **Trading** — accept, decline, send and review trade offers, confirm them, copy your trade link, and auto-accept gifts.
-- **Steam Market** — browse and manage your market activity.
-- **Account pages** — change Steam name, change password, clear name history, manage Family Library Sharing and Family View, check friends status and inventory value.
-- **Game tools** — per-game hours across all games, launch options, and the CS2 / Rust helpers above.
-- **Idle & card farming** — idle games you choose for playtime and farm trading-card drops across your accounts, with auto-start per account.
-- **Maintenance** — VAC repair, a network/connection test, an optional **DNS accelerator** (DoH + hosts, no proxy, no certificates), a hosts editor, and **ArchiSteamFarm (ASF)** integration using your vault accounts.
-
-> Tools live under **Steam tools** and the **More ▾** menu on each account. Turn on **Show advanced tools** in Settings to reveal the full set.
-
----
-
-## Other launchers
-
-Beyond Steam, the loader can save and switch sign-ins for **22 other apps**, including Epic Games, Battle.net, EA app, Ubisoft Connect, Riot Client (VALORANT / League), GOG Galaxy, Rockstar, Jagex, Escape from Tarkov (BSG), Albion Online, Discord, Spotify and more — handy if you run multiple accounts on those too.
-
----
-
-## Settings & personalisation
-
-Make the loader fit how you play. All changes save automatically under **Settings**.
-
-**Keep accounts safe**
-- **App lock** — a separate password that locks the loader, with auto-lock after idle and a **Ctrl+L** lock hotkey.
-- **Windows Hello** unlock.
-- **Privacy mode** — hide login names on cards and details so you can stream or screenshare.
-- **Hide from screen capture (streamproof)** — the loader window won't appear in OBS or screen recordings.
-- **Clipboard auto-clear** — passwords and codes you copy are wiped from the clipboard after a short delay.
-
-**Steam login hardening** (applied each time you sign in)
-- Disable CS2 Workshop map downloads, Remote Play, Steam Cloud, and new-release news on login — faster, quieter sign-ins.
-
-**Steam cleaner**
-- **Quick Clean** or **auto-clean on unlock** clears leftover Steam data so accounts don't bleed into each other. Closes Steam first, and can clear Workshop subscriptions.
-
-**Backups**
-- Automatic encrypted backups with a backup password, a kept-copies limit, and optional **cloud backup** (encrypted on your PC, uploaded at most once a day when the vault changes).
-
-**Appearance & behaviour**
-- Light / dark theme, app language (5 languages), minimise to tray, desktop notifications (optionally combined into one notice), a recent-sales news bar, and **Show advanced tools** to reveal the cleaner, groups, bulk-select and the full tool set.
-- Opt-in anonymous crash reports (never includes logins, tokens or account data).
-
----
-
-## Keyboard shortcuts
-
-| Shortcut | Action |
-| --- | --- |
-| **Ctrl+K** | Quick Switch — jump to any account |
-| **Ctrl+L** | Lock the loader (after setting an app-lock password) |
-| **Ctrl+A** | Select all accounts in the current group |
-| **Ctrl+Z** | Undo an account removal (within 15 seconds) |
-
-**Search filters:** `is:ready`, `is:rejected`, `is:expiring`, `game:rust`, `tag:main` — combine them in the search box, then save the search from **Filters**.
+If Windows shows a warning, see [Checking your download](#checking-your-download).
 
 ---
 
 ## The store (optional)
 
-If you want a ready-to-play account instead of setting one up yourself:
+The loader works fully without the store. If you do want an account:
 
-- **Games:** CS2, Rust, Rainbow Six Siege, Apex Legends, ARC Raiders, Escape from Tarkov, DayZ, Battlefield 6, Modern Warfare 4, ARK Ascended, Wardogs and ROB RUN — with **live stock and prices**.
-- **Pay with crypto:** SOL, USDC or USDT, **on the Solana network only**.
-  > ⚠️ Never send on Ethereum (ERC20), Tron (TRC20) or BNB Chain (BEP20). Those payments cannot arrive.
-- **Automatic delivery.** The account is added to your vault a few minutes after payment confirms — then it's a one-click launch like any other.
-- **Warranty:** every purchase includes a **6-hour** warranty (**12 hours** if you add it at checkout) with up to **3 replacements**. Account **bans are not covered**.
-- **Extras:** store credit, gifting, pre-orders and back-in-stock alerts.
+1. Open **Store**, choose a product and press **Buy**. Live stock and prices are shown there.
+2. Pay the exact amount in **SOL, USDC or USDT on Solana** by scanning the QR code with your wallet.
+3. Once the payment confirms, the account is saved to **My accounts** automatically.
 
-> ✅ **Buying takes ~2 minutes and is covered.** Pick an account → scan the QR with your wallet → it lands in your vault automatically. Every order has a warranty with up to 3 replacements. Prices start from a few dollars.
+> ⚠️ **Solana network only.** Payments sent on Ethereum (ERC20), Tron (TRC20) or BNB Chain (BEP20) cannot arrive.
 
----
+**Games:** CS2, Rust, Rainbow Six Siege, Apex Legends, ARC Raiders, Escape from Tarkov, DayZ, Battlefield 6, Modern Warfare 4, ARK Ascended, Wardogs and ROB RUN. Stock changes.
 
-## Getting started
+### Know what you're buying
 
-### 1. Download & run
-1. Download `BaimTheoryLoader.exe` from the **[latest release](https://github.com/koryboyd/BaimTheory-Loader/releases/latest)**.
-2. Put it in its own folder and double-click it. **Don't run it as administrator.** Nothing is installed.
-3. On first launch, set a **master password** (and optionally **Windows Hello**) to protect your vault.
+| | |
+| --- | --- |
+| **You receive** | A Steam **login token only**. It signs you in through the loader. |
+| **You don't receive** | The account's password or its email. These accounts have had a previous owner, and access can end if the token stops working. |
+| **Warranty** | **6 hours** from delivery, or **12 hours** if you tick it at checkout. Up to **3 replacements** if the account stops signing in. |
+| **Not covered** | Bans and CS2 cooldowns, or any problem after the warranty ends. |
+| **Pre-orders** | Delivered when stock returns, with no set date. Not refunded because of waiting. |
 
-### 2a. Add an account you already own
-1. Open **My accounts → Add accounts**.
-2. Sign in with the account's **Steam password** (the loader fetches a login token), or paste a `login----token` line, or import a `.maFile`.
-3. Select the account and press **Launch**.
+**Paid but nothing arrived?** Open **Purchases**, select the checkout, press **I already paid** and paste your transaction ID.
 
-### 2b. Or buy one
-1. Open **Store**, pick an account, choose quantity (tick 12-hour warranty if you want it) and **Buy**.
-2. Pay the exact amount shown in SOL, USDC or USDT **on Solana** — scan the QR with your wallet.
-3. The account lands in your vault automatically. Open **My accounts** and press **Launch**.
-
-**Requirements:** Windows 10 or 11 (64-bit), with Steam installed.
+**Account stopped working?** Right-click it in **My accounts** and choose **Something wrong?** while the warranty is running.
 
 ---
 
-## Make the most of it
+## Features
 
-A quick path from "installed" to "power user":
+### Accounts and launching
 
-1. **Lock it down.** Set a master password, turn on **Windows Hello** and **App lock** with a short auto-lock, so a walk-away never exposes your accounts.
-2. **Turn on backups.** Set a backup folder and password, enable **automatic** and **cloud** backups. Now a dead PC or fresh Windows install can't lose your accounts.
-3. **Organise.** Tag accounts (`main`, `smurf`, `rust`), drop them into groups, and favourite the ones you use daily.
-4. **Launch like a pro.** Press **Ctrl+K**, type a name or a filter (`game:rust`, `is:ready`), hit Enter — signed in. Pick a game to auto-start after sign-in so you go straight into the match.
-5. **Stay stream-safe.** Flip on **Privacy mode** and **Hide from screen capture** before you go live.
-6. **Keep accounts healthy.** Let the background sign-in check run; sort by **expiring** or **rejected** from the Dashboard and refresh tokens before they bite.
-7. **Run advanced tools.** Enable **Show advanced tools** for the cleaner, bulk-select and the full Steam toolbox (authenticator, trading, ASF, idling).
+- Start a game automatically after sign-in, with launch options for each account.
+- Sign in as Invisible, or start Steam in offline mode after one online sign-in on that PC.
+- Choose one account to sign in when the loader starts.
+- Rest an account so **Launch next** skips it for a while.
+- Create a desktop shortcut for any account.
+- Back up, restore and copy game settings between accounts.
+
+<details>
+<summary><b>CS2 and Rust extras</b></summary>
+
+- **CS2:** copy settings and weapon loadouts between accounts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, and open Leetify or csstats.gg.
+- **Rust:** save and apply settings and launch options for each account.
+
+</details>
+
+<details>
+<summary><b>Steam tools</b></summary>
+
+- **Steam Guard:** link, move or remove the mobile authenticator, show live codes, and approve or deny sign-ins.
+- **Trading and market:** send, accept, decline and confirm trades, auto-accept gifts, and manage market listings.
+- **Account:** change your Steam name, clear name history, and manage Family View and Family Library Sharing.
+- **Idling:** farm trading cards or build up hours in games you choose.
+- **Maintenance:** VAC repair, network test, DNS accelerator, hosts editor and ArchiSteamFarm.
+
+If you can't see a tool, turn on **Show advanced tools** in Settings.
+
+</details>
+
+<details>
+<summary><b>Other launchers</b></summary>
+
+Save and switch sign-ins for 22 other apps, including Epic Games, Battle.net, EA app, Ubisoft Connect, Riot Client, GOG Galaxy, Rockstar, Roblox, Jagex, Escape from Tarkov, Albion Online, Discord and Spotify.
+
+</details>
+
+<details>
+<summary><b>Settings and privacy options</b></summary>
+
+- App lock with auto-lock, and Windows Hello.
+- Privacy mode to hide login names, and an option to hide the window from screen capture.
+- Copied logins clear from the clipboard automatically.
+- Steam cleaner with a preview of everything it will remove.
+- Turn off Steam Cloud, Remote Play, Workshop downloads or release news at sign-in.
+- Light and dark themes.
+- Six languages: English, Русский, Português (Brasil), Español, Türkçe and 简体中文.
+
+</details>
+
+<details>
+<summary><b>Keyboard shortcuts and search filters</b></summary>
+
+| Shortcut | Action |
+| --- | --- |
+| **Ctrl+K** | Find and switch to an account |
+| **Enter** | Launch the selected account (list view) |
+| **F2** | Rename |
+| **Ctrl+A** | Tick every account the search shows |
+| **Delete** | Remove |
+| **Ctrl+Z** | Undo a removal, within 15 seconds |
+| **Ctrl+L** | Lock the loader, once an app lock is set |
+
+Filters: `is:ready`, `is:rejected`, `is:expiring`, `is:banned`, `game:rust`, `group:main`, `tag:smurf`. Put a minus in front to exclude, for example `is:ready -is:fav game:cs2`.
+
+</details>
 
 ---
 
-## Backups & moving to a new PC
+## Security and privacy
 
-- **Automatic backups** keep an encrypted copy of your vault so you never lose your accounts.
-- **Export/Import encrypted vault** (`.btvault`) to move everything to a new PC.
-- **Cloud recovery** lets you restore your vault with a recovery code after a reinstall.
+- **Your own accounts stay in your vault.** It's encrypted with Windows' built-in protection (DPAPI), or with your master password if you set one. Logins and tokens are only used to sign in to Steam and are never sent to us in readable form.
+- **Cloud backup is optional.** Your vault is encrypted on your PC with your recovery code before it is uploaded.
+- **Store purchases pass through our server.** They are encrypted until delivery, and the usable login is deleted once your loader confirms it saved the account.
+- **Updates are checked.** An update installs only if its signatures and exact file hash match.
 
-> Keep your `.btvault` file, your backup password and your recovery code safe. Anyone who has them can open your vault.
+> 🔑 **Nobody can recover a forgotten master password, including us.** Keep an encrypted backup and store its password somewhere safe.
 
----
+Never share your vault file, backup password, recovery code or a `login----token` line. Anyone who has them may be able to use your accounts.
 
-## Security & privacy
+### Backups and moving to a new PC
 
-- Your account logins are stored **encrypted on your PC**, protected with Windows DPAPI and your master password — never uploaded to a server.
-- Lock the app with a **master password** or **Windows Hello**, with a lock hotkey and a privacy mode that hides logins.
-- Store purchases pass briefly through the backend only so the paid order can be delivered to your vault; usable login data is removed afterwards.
-- Logs never contain your passwords or tokens.
+- **Automatic backups** save encrypted `.btvault` files to a folder you choose.
+- **Export and import** a `.btvault` file to move everything to another PC.
+- **Cloud backup** restores your vault with your recovery code.
 
-**Golden rule:** never share your vault file, backup password, recovery code, or an account's `login----token` with anyone. They work like a password.
+### Checking your download
 
----
+Download the loader only from this repository's [Releases page](https://github.com/koryboyd/BaimTheory-Loader/releases). After that, it updates itself.
 
-## Updates
+The app isn't code-signed yet, so Windows SmartScreen may show **"Windows protected your PC"**. Before you continue:
 
-The loader updates itself. Every update is verified against our signing keys and an exact file hash before it installs, so you always run a genuine build.
+1. On the release page, find the **SHA-256** value GitHub shows beside the `.exe`.
+2. In PowerShell, open your download folder and run `Get-FileHash .\BaimTheoryLoader*.exe`.
+3. If the two values match, choose **More info → Run anyway**. If they don't, delete the file.
 
----
-
-## Is it safe? Verify every download
-
-BaimTheory Loader is distributed **only** from this GitHub page and its [Releases](https://github.com/koryboyd/BaimTheory-Loader/releases). Don't trust copies from anywhere else.
-
-- **Scan it yourself.** Every release lists the file's **SHA-256**. Paste that hash into [VirusTotal](https://www.virustotal.com/gui/home/search), or upload the `.exe` directly, to see the scan.
-- **Check the hash matches.** In PowerShell: `Get-FileHash .\BaimTheoryLoader.exe` — it must match the value in the release notes.
-- **Verified updates.** The loader only installs updates that match our signing keys and an exact file hash, so you always run a genuine build.
-
-### "Windows protected your PC"
-
-The app isn't code-signed yet, so Windows **SmartScreen** may warn you the first time you run it. Click **More info → Run anyway** — after you've confirmed the SHA-256 above.
+You can also scan the file yourself on [VirusTotal](https://www.virustotal.com/gui/home/upload).
 
 ---
 
 ## FAQ
 
-**Is it free?** Yes. The loader and all its tools are free. You only pay if you choose to buy an account in the store.
+**Is it free?** Yes. You only pay if you buy an account in the store.
 
-**Do I have to buy accounts to use it?** No. It's a full multi-account loader for accounts you already own.
+**Do I need to buy an account?** No. It works with accounts you already own.
 
-**Does it need my Steam password every time?** No. It stores a login token, so after the first sign-in it launches without a password or Steam Guard prompt.
+**Will I need my password every time?** No. The loader uses a saved login token. You may need to sign in again if Steam expires or rejects it.
 
-**Is my Steam password safe?** It's encrypted locally on your PC and never sent to us. You can also add accounts by token and never enter a password at all.
+**Can I use it on more than one PC?** Yes. Move your vault with an encrypted export, or use cloud backup.
 
-**Can I use it on multiple PCs?** Yes — export your encrypted vault or use cloud recovery to bring your accounts to another PC.
+**Does it work offline?** The vault and settings do. The store needs a connection.
 
-**Does it work with VAC / is it a cheat?** No. It's an account manager and sign-in helper. It doesn't touch any game's anti-cheat.
+**Is it a cheat?** No. It manages accounts and sign-ins, and doesn't touch any game's anti-cheat.
 
 ---
 
 ## Support
 
-- 💬 **[Discord](https://discord.gg/7F2vyGDcy4)** — fastest help, live stock and buying support.
-- 🐛 **[Open an issue](https://github.com/koryboyd/BaimTheory-Loader/issues)** for bugs and feature requests.
+- 💬 **[Discord](https://discord.gg/7F2vyGDcy4)** for help and buying questions.
+- 🐛 **[Open an issue](https://github.com/koryboyd/BaimTheory-Loader/issues)** for bugs and feature requests. Issues are public, so never post logins, tokens or purchase details.
 - Or use **Help & support** inside the loader.
-
-*This repository hosts the official BaimTheory Loader download and release notes.*
