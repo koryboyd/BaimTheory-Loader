@@ -10,35 +10,7 @@ Sign in to any Steam account instantly — no password typing, no Steam Guard co
 
 Grab `BaimTheoryLoader.exe` from the **Assets** list. Free. No install.
 
-<br>
-
-![BaimTheory Loader — your encrypted account vault](docs/screenshots/vault.png)
-
 </div>
-
----
-
-## A look inside
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/screenshots/dashboard.png" alt="Dashboard"><br><sub><b>Dashboard</b> — quick launch, vault health and what needs attention at a glance.</sub></td>
-    <td width="50%"><img src="docs/screenshots/vault.png" alt="Vault"><br><sub><b>Vault</b> — all your accounts, grouped and searchable, with bans, cooldowns, hours and ranks per account.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/store.png" alt="Store"><br><sub><b>Store</b> — ready-to-play accounts with live stock and prices, paid in crypto on Solana.</sub></td>
-    <td><img src="docs/screenshots/steam-tools.png" alt="Steam tools"><br><sub><b>Steam tools</b> — Steam Guard codes, confirmations and trades without the mobile app.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/purchases.png" alt="Purchases"><br><sub><b>Purchases</b> — every order, delivery status and warranty in one place.</sub></td>
-    <td><img src="docs/screenshots/settings.png" alt="Security & Privacy"><br><sub><b>Security &amp; Privacy</b> — master password, Windows Hello and a vault encrypted on your PC.</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2"><img src="docs/screenshots/launchers.png" alt="Launchers"><br><sub><b>Launchers</b> — save and switch sign-ins for 22 apps beyond Steam.</sub></td>
-  </tr>
-</table>
-
-> Previews of the Windows app. Account names and figures shown are examples.
 
 ---
 
