@@ -55,20 +55,23 @@ This is the heart of the app, and it works with any Steam account you own.
 
 ### Your vault
 - Add accounts by **Steam password** or by **login token**, or import a `.maFile` for Steam Guard.
-- **Groups and tags** (`main`, `smurf`, `rust`…) plus instant search and **Quick Switch (Ctrl+K)**.
-- **Health at a glance:** VAC/game bans, CS2 cooldowns, hours, Steam level, token expiry — each account shows its status before you launch.
-- **Favourites**, custom display names, and private notes stored only in your encrypted vault.
+- **Groups and tags** (`main`, `smurf`, `rust`…), favourites, custom display names, and private notes stored only in your encrypted vault.
+- **Powerful search.** Type in the search box or press **Ctrl+K** anywhere to jump to an account. The box understands filters like `is:ready`, `is:rejected`, `is:expiring`, `game:rust` and `tag:main`, and you can **save searches** you use often.
+- **Dashboard** tiles summarise your vault at a glance — ready to launch, tokens expiring, rejected — and click a tile to open those accounts.
+- **Health at a glance:** VAC/game bans, CS2 cooldowns, hours, Steam level and token expiry show on every account before you launch, kept fresh by a background check.
 
 ### Launching
-- **One click to play.** The loader closes Steam if it's open and reopens it already signed in to the chosen account. Your other accounts stay saved.
+- **One click to play.** The loader closes Steam if it's open and reopens it already signed in to the chosen account. Your other accounts stay saved — no password, no Steam Guard code.
 - **Start a game straight away** — pick a game to auto-launch after sign-in, with per-account launch options.
-- **Sign in Invisible or Online**, start Steam in **offline mode**, or set an account to sign in automatically when the loader opens.
+- **Sign in Invisible or Online**, or start Steam in **offline mode** (after one online sign-in on that PC).
+- **Auto-start accounts** — mark accounts to sign in automatically when the loader opens.
+- **Rest / rotate accounts** — "rest" an account to skip it in *Launch next*, handy for rotating smurfs or cooling down after a match.
 - Create a **desktop shortcut** to launch a specific account directly.
 
 ### Per-game extras
-- **CS2:** copy configs and weapon loadouts between accounts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, view stats.
+- **CS2:** copy configs and weapon loadouts between accounts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, view stats on Leetify / csstats.gg.
 - **Rust:** save and apply per-account Rust configs and launch options.
-- Back up and restore any game's settings (Steam userdata).
+- **Any game:** back up and restore a game's settings (Steam userdata), or copy one account's settings to another.
 
 ---
 
@@ -76,17 +79,61 @@ This is the heart of the app, and it works with any Steam account you own.
 
 A built-in toolbox so you rarely need Steam's mobile app or extra sites:
 
-- **Steam Guard authenticator** — turn an account's phone authenticator on, show live 2FA codes, and approve or deny sign-in requests.
-- **Trade offers & market** — accept, decline, send and confirm trades; copy your trade link; auto-accept gifts.
-- **Account pages** — change Steam name, change password, clear name history, Family Library Sharing, Family View.
-- **Idle & card farming** — idle games for playtime and farm trading-card drops across your accounts.
-- **Maintenance** — VAC repair, a network/connection test, an optional DNS accelerator, a hosts editor, and ArchiSteamFarm (ASF) integration.
+- **Mobile authenticator** — turn an account's Steam Guard mobile authenticator on, show **live 2FA codes**, export authenticator files, and import existing `.maFile`s.
+- **Sign-in approvals** — approve or deny Steam sign-in requests right from the loader, like the phone app's green tick.
+- **Trading** — accept, decline, send and review trade offers, confirm them, copy your trade link, and auto-accept gifts.
+- **Steam Market** — browse and manage your market activity.
+- **Account pages** — change Steam name, change password, clear name history, manage Family Library Sharing and Family View, check friends status and inventory value.
+- **Game tools** — per-game hours across all games, launch options, and the CS2 / Rust helpers above.
+- **Idle & card farming** — idle games you choose for playtime and farm trading-card drops across your accounts, with auto-start per account.
+- **Maintenance** — VAC repair, a network/connection test, an optional **DNS accelerator** (DoH + hosts, no proxy, no certificates), a hosts editor, and **ArchiSteamFarm (ASF)** integration using your vault accounts.
+
+> Tools live under **Steam tools** and the **More ▾** menu on each account. Turn on **Show advanced tools** in Settings to reveal the full set.
 
 ---
 
 ## Other launchers
 
-Beyond Steam, the loader can save and switch sign-ins for **22 other apps**, including Epic Games, Battle.net, EA app, Ubisoft Connect, Riot Client, GOG Galaxy, Rockstar, Discord, Spotify and more — handy if you run multiple accounts on those too.
+Beyond Steam, the loader can save and switch sign-ins for **22 other apps**, including Epic Games, Battle.net, EA app, Ubisoft Connect, Riot Client (VALORANT / League), GOG Galaxy, Rockstar, Jagex, Escape from Tarkov (BSG), Albion Online, Discord, Spotify and more — handy if you run multiple accounts on those too.
+
+---
+
+## Settings & personalisation
+
+Make the loader fit how you play. All changes save automatically under **Settings**.
+
+**Keep accounts safe**
+- **App lock** — a separate password that locks the loader, with auto-lock after idle and a **Ctrl+L** lock hotkey.
+- **Windows Hello** unlock.
+- **Privacy mode** — hide login names on cards and details so you can stream or screenshare.
+- **Hide from screen capture (streamproof)** — the loader window won't appear in OBS or screen recordings.
+- **Clipboard auto-clear** — passwords and codes you copy are wiped from the clipboard after a short delay.
+
+**Steam login hardening** (applied each time you sign in)
+- Disable CS2 Workshop map downloads, Remote Play, Steam Cloud, and new-release news on login — faster, quieter sign-ins.
+
+**Steam cleaner**
+- **Quick Clean** or **auto-clean on unlock** clears leftover Steam data so accounts don't bleed into each other. Closes Steam first, and can clear Workshop subscriptions.
+
+**Backups**
+- Automatic encrypted backups with a backup password, a kept-copies limit, and optional **cloud backup** (encrypted on your PC, uploaded at most once a day when the vault changes).
+
+**Appearance & behaviour**
+- Light / dark theme, app language (5 languages), minimise to tray, desktop notifications (optionally combined into one notice), a recent-sales news bar, and **Show advanced tools** to reveal the cleaner, groups, bulk-select and the full tool set.
+- Opt-in anonymous crash reports (never includes logins, tokens or account data).
+
+---
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| **Ctrl+K** | Quick Switch — jump to any account |
+| **Ctrl+L** | Lock the loader (after setting an app-lock password) |
+| **Ctrl+A** | Select all accounts in the current group |
+| **Ctrl+Z** | Undo an account removal (within 15 seconds) |
+
+**Search filters:** `is:ready`, `is:rejected`, `is:expiring`, `game:rust`, `tag:main` — combine them in the search box, then save the search from **Filters**.
 
 ---
 
@@ -123,6 +170,20 @@ If you want a ready-to-play account instead of setting one up yourself:
 3. The account lands in your vault automatically. Open **My accounts** and press **Launch**.
 
 **Requirements:** Windows 10 or 11 (64-bit), with Steam installed.
+
+---
+
+## Make the most of it
+
+A quick path from "installed" to "power user":
+
+1. **Lock it down.** Set a master password, turn on **Windows Hello** and **App lock** with a short auto-lock, so a walk-away never exposes your accounts.
+2. **Turn on backups.** Set a backup folder and password, enable **automatic** and **cloud** backups. Now a dead PC or fresh Windows install can't lose your accounts.
+3. **Organise.** Tag accounts (`main`, `smurf`, `rust`), drop them into groups, and favourite the ones you use daily.
+4. **Launch like a pro.** Press **Ctrl+K**, type a name or a filter (`game:rust`, `is:ready`), hit Enter — signed in. Pick a game to auto-start after sign-in so you go straight into the match.
+5. **Stay stream-safe.** Flip on **Privacy mode** and **Hide from screen capture** before you go live.
+6. **Keep accounts healthy.** Let the background sign-in check run; sort by **expiring** or **rejected** from the Dashboard and refresh tokens before they bite.
+7. **Run advanced tools.** Enable **Show advanced tools** for the cleaner, bulk-select and the full Steam toolbox (authenticator, trading, ASF, idling).
 
 ---
 
