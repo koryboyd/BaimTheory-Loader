@@ -15,9 +15,11 @@ Get the `.exe` from the **Assets** list. Windows 10 or 11 (64-bit), with Steam i
 ![Price](https://img.shields.io/badge/loader-free-2fae69)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/7F2vyGDcy4)
 
-[Get started](#get-started) · [Store](#the-store-optional) · [Features](#features) · [Security](#security-and-privacy) · [FAQ](#faq) · [Discord](https://discord.gg/7F2vyGDcy4)
+[Get started](#get-started) · [Store](#the-store-optional) · [Features](#features) · [Screenshots](#screenshots) · [Security](#security-and-privacy) · [FAQ](#faq) · [Discord](https://discord.gg/7F2vyGDcy4)
 
 </div>
+
+![My accounts, with CS2 rank, cooldown, token and inventory details](screenshots/accounts.png)
 
 ---
 
@@ -84,11 +86,14 @@ The loader works fully without the store. If you do want an account:
 - Rest an account so **Launch next** skips it for a while.
 - Create a desktop shortcut for any account.
 - Back up, restore and copy game settings between accounts.
+- Back up and restore game saves, also for games without Steam Cloud.
+- **Prepare accounts:** clear Workshop items, set privacy, notifications, a CS2 loadout and your saved profile on one or many accounts.
+- Protect an account so it can't be removed by accident.
 
 <details>
 <summary><b>CS2 and Rust extras</b></summary>
 
-- **CS2:** copy settings and weapon loadouts between accounts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, and open Leetify or csstats.gg.
+- **CS2:** copy settings between accounts, save, edit and hand out weapon loadouts, clear Workshop subscriptions, claim the weekly drop, copy your friend code, and open Leetify or csstats.gg.
 - **Rust:** save and apply settings and launch options for each account.
 
 </details>
@@ -98,11 +103,20 @@ The loader works fully without the store. If you do want an account:
 
 - **Steam Guard:** link, move or remove the mobile authenticator, show live codes, and approve or deny sign-ins.
 - **Trading and market:** send, accept, decline and confirm trades, auto-accept gifts, and manage market listings.
-- **Account:** change your Steam name, clear name history, and manage Family View and Family Library Sharing.
+- **Account:** change your Steam name, profile, picture and privacy, clear name history, and manage Family View and Family Library Sharing.
 - **Idling:** farm trading cards or build up hours in games you choose.
 - **Maintenance:** VAC repair, network test, DNS accelerator, hosts editor and ArchiSteamFarm.
 
 If you can't see a tool, turn on **Show advanced tools** in Settings.
+
+</details>
+
+<details>
+<summary><b>PC and game tools</b></summary>
+
+- **Game window tools:** make a game borderless, keep it on top, mute it in the background or move it to another monitor, and remember that for each game.
+- **CPU priority and cores:** choose how much of the processor each game gets.
+- **Caches:** clear shader caches and the Epic, EA, Ubisoft, Battle.net and GOG launcher caches.
 
 </details>
 
@@ -140,6 +154,97 @@ Save and switch sign-ins for 22 other apps, including Epic Games, Battle.net, EA
 | **Ctrl+L** | Lock the loader, once an app lock is set |
 
 Filters: `is:ready`, `is:rejected`, `is:expiring`, `is:banned`, `game:rust`, `group:main`, `tag:smurf`. Put a minus in front to exclude, for example `is:ready -is:fav game:cs2`.
+
+</details>
+
+---
+
+## Screenshots
+
+Real captures of version 81 with demo accounts. They were taken on Linux with Wine, so fonts and buttons look a little different on Windows.
+
+| Dashboard | Accounts as cards |
+| --- | --- |
+| ![Dashboard](screenshots/dashboard.png) | ![Accounts as cards](screenshots/accounts-cards.png) |
+
+| Select many accounts at once | Light theme |
+| --- | --- |
+| ![Select many accounts at once](screenshots/select.png) | ![Light theme](screenshots/accounts-light.png) |
+
+<details>
+<summary><b>Prepare accounts, profile and CS2 loadouts</b></summary>
+
+| Prepare accounts | Profile and privacy |
+| --- | --- |
+| ![Prepare accounts](screenshots/prepare.png) | ![Profile and privacy](screenshots/profile.png) |
+
+| CS2 loadouts | Loadout editor |
+| --- | --- |
+| ![CS2 loadouts](screenshots/loadouts.png) | ![Loadout editor](screenshots/loadout-editor.png) |
+
+</details>
+
+<details>
+<summary><b>Steam tools</b></summary>
+
+| All Steam tools | Authenticator codes |
+| --- | --- |
+| ![All Steam tools](screenshots/steam-tools.png) | ![Authenticator codes](screenshots/authenticator-codes.png) |
+
+| Game tools | Steam start options |
+| --- | --- |
+| ![Game tools](screenshots/game-tools.png) | ![Steam start options](screenshots/start-options.png) |
+
+| Idle games and farm cards | Farming options |
+| --- | --- |
+| ![Idle games and farm cards](screenshots/idle-games.png) | ![Farming options](screenshots/farming.png) |
+
+| VAC repair | More loader options |
+| --- | --- |
+| ![VAC repair](screenshots/vac.png) | ![More loader options](screenshots/loader-options.png) |
+
+</details>
+
+<details>
+<summary><b>PC and game tools</b></summary>
+
+| Game saves | Game window tools |
+| --- | --- |
+| ![Game saves](screenshots/game-saves.png) | ![Game window tools](screenshots/window-tools.png) |
+
+| CPU priority and cores | Game and launcher caches |
+| --- | --- |
+| ![CPU priority and cores](screenshots/cpu.png) | ![Game and launcher caches](screenshots/caches.png) |
+
+</details>
+
+<details>
+<summary><b>Other launchers</b></summary>
+
+| Switch sign-ins for other apps |
+| --- |
+| ![Switch sign-ins for other apps](screenshots/launchers.png) |
+
+</details>
+
+<details>
+<summary><b>Settings</b></summary>
+
+| General | Appearance |
+| --- | --- |
+| ![General](screenshots/settings-general.png) | ![Appearance](screenshots/settings-appearance.png) |
+
+| Notifications | Launch & Steam |
+| --- | --- |
+| ![Notifications](screenshots/settings-notifications.png) | ![Launch & Steam](screenshots/settings-launch.png) |
+
+| Backup | Security & Privacy |
+| --- | --- |
+| ![Backup](screenshots/settings-backup.png) | ![Security & Privacy](screenshots/settings-security.png) |
+
+| Cleaner |
+| --- |
+| ![Cleaner](screenshots/settings-cleaner.png) |
 
 </details>
 
